@@ -1,2 +1,3 @@
-# Fashion-
-Trends in Fashion 
+# my first repo
+-
+ 
